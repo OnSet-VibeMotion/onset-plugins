@@ -157,6 +157,13 @@
           "commit": "327ba1d818351608600bfbe44a7b53189c469fa7",
           "requires_onset": "0.1.0",
           "digest": "sha256:17cca52bec8c36f29e2bc15ea02f89c2384678e9d68ae633658f895a40b8c781"
+        },
+        {
+          "version": "0.2.0",
+          "ref": "v0.2.0",
+          "commit": "acabe6a0f15055d6acb155327a15b6014b3bc5c5",
+          "requires_onset": "0.1.0",
+          "digest": "sha256:b518cd9bec1e2b92613a7ee698215c055226f39e2a2a0de8c47e58cadc818291"
         }
       ]
     }
