@@ -47,6 +47,13 @@
           "commit": "fbfafe0c0cbf43570281a89708044e91b2683254",
           "requires_onset": "0.1.0",
           "digest": "sha256:5c26c2bd5de991b16539402d11b1b4d9ea79a606bcb612949a021b197fb32bd8"
+        },
+        {
+          "version": "0.4.0",
+          "ref": "v0.4.0",
+          "commit": "f5a55f9a7ac266487b338afad1ee74bf7690d27a",
+          "requires_onset": "0.1.0",
+          "digest": "sha256:2b2ebbedab44eb89bd5170855d15665e44f360d22564c8d38f1a45f50d131644"
         }
       ]
     },
