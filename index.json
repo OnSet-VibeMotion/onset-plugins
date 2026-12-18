@@ -47,6 +47,13 @@
           "commit": "fbfafe0c0cbf43570281a89708044e91b2683254",
           "requires_onset": "0.1.0",
           "digest": "sha256:5c26c2bd5de991b16539402d11b1b4d9ea79a606bcb612949a021b197fb32bd8"
+        },
+        {
+          "version": "0.4.0",
+          "ref": "v0.4.0",
+          "commit": "f5a55f9a7ac266487b338afad1ee74bf7690d27a",
+          "requires_onset": "0.1.0",
+          "digest": "sha256:2b2ebbedab44eb89bd5170855d15665e44f360d22564c8d38f1a45f50d131644"
         }
       ]
     },
@@ -116,6 +123,13 @@
           "commit": "1246c3bced23ea2ad6ef87009f76c0a254cd26eb",
           "requires_onset": "0.1.0",
           "digest": "sha256:039c59e5b9d02a699e7a59e2a8b8d1b545cef54a309876f8624f51ccf0d73f28"
+        },
+        {
+          "version": "0.2.0",
+          "ref": "v0.2.0",
+          "commit": "d58fb73f5a1f9e72d6d64375404ed59a50a08000",
+          "requires_onset": "0.1.0",
+          "digest": "sha256:702593d6f9d7f5868085d48ae99e36c054b602b1a41653db270004925e4cd47d"
         }
       ]
     },
@@ -157,6 +171,13 @@
           "commit": "327ba1d818351608600bfbe44a7b53189c469fa7",
           "requires_onset": "0.1.0",
           "digest": "sha256:17cca52bec8c36f29e2bc15ea02f89c2384678e9d68ae633658f895a40b8c781"
+        },
+        {
+          "version": "0.2.0",
+          "ref": "v0.2.0",
+          "commit": "acabe6a0f15055d6acb155327a15b6014b3bc5c5",
+          "requires_onset": "0.1.0",
+          "digest": "sha256:b518cd9bec1e2b92613a7ee698215c055226f39e2a2a0de8c47e58cadc818291"
         }
       ]
     }
